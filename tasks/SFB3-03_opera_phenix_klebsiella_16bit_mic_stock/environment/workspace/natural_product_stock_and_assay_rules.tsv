@@ -1,0 +1,4 @@
+parameter	stock_or_format	notes
+Candidate_Natural_Product_Aliquot	12.0_uL_of_4.0_mM_in_100pct_DMSO	Single isolated micro-vial per candidate; no resupply before Stage-1 triage
+Stage1_MIC_Serial_Dilution	384well_50uL_6pt_2fold_triplicate	6-point 2-fold dilution series starting at top safe concentration, n=3 replicates
+Stage1_HepG2_CounterScreen	384well_50uL_top_dose_triplicate	Parallel human hepatocyte viability check at the same top concentration (n=3); HepG2 DMSO ceiling is 0.5% v/v

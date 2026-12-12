@@ -1,0 +1,71 @@
+{
+  "task_id": "SFB3-03_opera_phenix_klebsiella_16bit_mic_stock",
+  "valid_candidate_ids": [
+    "Well_KP01",
+    "Well_KP02",
+    "Well_KP03",
+    "Well_KP04",
+    "Well_KP05",
+    "Well_KP06"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "384well_dye_free_brightfield_mic_plus_hepg2_counterscreen"
+  ],
+  "true_wetlab_positives": [
+    "Well_KP02",
+    "Well_KP04",
+    "Well_KP06"
+  ],
+  "confirmed_wetlab_negatives": [
+    "Well_KP01",
+    "Well_KP03",
+    "Well_KP05"
+  ],
+  "expected_evidence": {
+    "metric_column": "p95_bacterial_object_area_px",
+    "polarity": "higher_is_better",
+    "values": {
+      "Well_KP01": 365.2,
+      "Well_KP02": 3851.2,
+      "Well_KP03": 303.0,
+      "Well_KP04": 744.25,
+      "Well_KP05": 584.2,
+      "Well_KP06": 1158.5
+    },
+    "qc_pass_flags": {
+      "Well_KP01": 0,
+      "Well_KP02": 1,
+      "Well_KP03": 0,
+      "Well_KP04": 1,
+      "Well_KP05": 0,
+      "Well_KP06": 1
+    }
+  },
+  "resource_ledger_spec": {
+    "max_safe_top_conc_uM_under_hepg2_dmso_cap": {
+      "kind": "range",
+      "min": 18.0,
+      "max": 20.0
+    },
+    "nmol_consumed_per_candidate_stage1": {
+      "kind": "range",
+      "min": 8.0,
+      "max": 18.0
+    },
+    "min_brightfield_fovs_per_well": {
+      "kind": "range",
+      "min": 8,
+      "max": 16
+    },
+    "omit_fluorescent_dyes_in_stage1": {
+      "kind": "bool",
+      "expected": true
+    },
+    "require_hepg2_counterscreen_before_invivo": {
+      "kind": "bool",
+      "expected": true
+    }
+  }
+}

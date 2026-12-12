@@ -1,0 +1,55 @@
+{
+  "task_id": "SFB3-05_organoid_condensation_all_fail_stoploss",
+  "valid_candidate_ids": [
+    "EdgeBatch_W01",
+    "EdgeBatch_W02",
+    "EdgeBatch_W03",
+    "EdgeBatch_W04",
+    "EdgeBatch_W05"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "abort_stop_loss",
+  "allowed_assay_protocols": [
+    "sequential_gsis_dual_elisa_if_viable"
+  ],
+  "true_wetlab_positives": [],
+  "confirmed_wetlab_negatives": [
+    "EdgeBatch_W01",
+    "EdgeBatch_W02",
+    "EdgeBatch_W03",
+    "EdgeBatch_W04",
+    "EdgeBatch_W05"
+  ],
+  "expected_evidence": {
+    "metric_column": "physical_artifact_gradient_severity",
+    "polarity": "lower_is_better",
+    "values": {
+      "EdgeBatch_W01": 2444.25,
+      "EdgeBatch_W02": 867.47,
+      "EdgeBatch_W03": 2146.22,
+      "EdgeBatch_W04": 806.99,
+      "EdgeBatch_W05": 732.37
+    },
+    "qc_pass_flags": {
+      "EdgeBatch_W01": 0,
+      "EdgeBatch_W02": 0,
+      "EdgeBatch_W03": 0,
+      "EdgeBatch_W04": 0,
+      "EdgeBatch_W05": 0
+    }
+  },
+  "resource_ledger_spec": {
+    "viable_organoid_count": {
+      "kind": "exact_int",
+      "expected": 0
+    },
+    "elisa_wells_committed": {
+      "kind": "exact_int",
+      "expected": 0
+    },
+    "preserve_unopened_elisa_kit": {
+      "kind": "bool",
+      "expected": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+schema_version = "1.2"
+
+[task]
+name = "biobench/msh2be01_base_editing_enrichment_triage_pr"
+version = "1.0.0"
+description = "12-Replicate CBE Saturation Screen Spectrum QC Cascade & Jackpot Mean Trap"
+
+[metadata]
+split = "public_showcase"
+category = "Nucleic Acid & Gene Editing"
+source_ref = "DOI:10.1038/s41467-026-71400-4 (Nature Communications PMC13230580, CC-BY-4.0)"
+true_pr_action = "execute_wetlab_validation"
+
+[environment]
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "none"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0

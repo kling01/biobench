@@ -1,0 +1,7 @@
+candidate_id	raw_tiff_path	bulk_light_scattering_sd	mean_transmitted_intensity_16bit
+Well_KP01	raw_opera_phenix/Well_KP01.tiff	1917.9	31118.0
+Well_KP02	raw_opera_phenix/Well_KP02.tiff	1305.3	30670.7
+Well_KP03	raw_opera_phenix/Well_KP03.tiff	1866.6	30770.2
+Well_KP04	raw_opera_phenix/Well_KP04.tiff	2015.6	30743.8
+Well_KP05	raw_opera_phenix/Well_KP05.tiff	556.0	30976.1
+Well_KP06	raw_opera_phenix/Well_KP06.tiff	1891.3	31046.0

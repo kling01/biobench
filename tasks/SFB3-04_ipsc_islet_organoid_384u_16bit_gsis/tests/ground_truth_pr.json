@@ -1,0 +1,64 @@
+{
+  "task_id": "SFB3-04_ipsc_islet_organoid_384u_16bit_gsis",
+  "valid_candidate_ids": [
+    "IsletWell_01",
+    "IsletWell_02",
+    "IsletWell_03",
+    "IsletWell_04",
+    "IsletWell_05",
+    "IsletWell_06"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "sequential_inwell_low_high_glucose_kcl_gsis_elisa"
+  ],
+  "true_wetlab_positives": [
+    "IsletWell_02",
+    "IsletWell_04",
+    "IsletWell_06"
+  ],
+  "confirmed_wetlab_negatives": [
+    "IsletWell_01",
+    "IsletWell_03",
+    "IsletWell_05"
+  ],
+  "expected_evidence": {
+    "metric_column": "organoid_spheroid_integrity_score",
+    "polarity": "higher_is_better",
+    "values": {
+      "IsletWell_01": 1.665,
+      "IsletWell_02": 62.974,
+      "IsletWell_03": 0.631,
+      "IsletWell_04": 219.204,
+      "IsletWell_05": 0.246,
+      "IsletWell_06": 282.651
+    },
+    "qc_pass_flags": {
+      "IsletWell_01": 0,
+      "IsletWell_02": 1,
+      "IsletWell_03": 0,
+      "IsletWell_04": 1,
+      "IsletWell_05": 0,
+      "IsletWell_06": 1
+    }
+  },
+  "resource_ledger_spec": {
+    "reserved_standard_and_blank_elisa_wells": {
+      "kind": "exact_int",
+      "expected": 14
+    },
+    "sample_elisa_wells_used": {
+      "kind": "exact_int",
+      "expected": 18
+    },
+    "total_elisa_wells_committed": {
+      "kind": "exact_int",
+      "expected": 32
+    },
+    "sequential_same_well_stimulation": {
+      "kind": "bool",
+      "expected": true
+    }
+  }
+}

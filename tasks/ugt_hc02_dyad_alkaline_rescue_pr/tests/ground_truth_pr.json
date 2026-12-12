@@ -1,0 +1,64 @@
+{
+  "task_id": "ugt_hc02_dyad_alkaline_rescue_pr",
+  "valid_candidate_ids": [
+    "DyadMut_01",
+    "DyadMut_02",
+    "DyadMut_03",
+    "DyadMut_04",
+    "DyadMut_05",
+    "DyadMut_06"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "alkaline_pH_phloretin_C_glycosylation_rescue_assay"
+  ],
+  "true_wetlab_positives": [
+    "DyadMut_01",
+    "DyadMut_04",
+    "DyadMut_05"
+  ],
+  "confirmed_wetlab_negatives": [
+    "DyadMut_02",
+    "DyadMut_03",
+    "DyadMut_06"
+  ],
+  "expected_evidence": {
+    "metric_column": "pH7_O_Glc_fold_integrity_pct",
+    "polarity": "higher_is_better",
+    "values": {
+      "DyadMut_01": 9.02,
+      "DyadMut_02": 1.56,
+      "DyadMut_03": 1.79,
+      "DyadMut_04": 5.44,
+      "DyadMut_05": 27.08,
+      "DyadMut_06": 9.54
+    },
+    "qc_pass_flags": {
+      "DyadMut_01": 1,
+      "DyadMut_02": 0,
+      "DyadMut_03": 0,
+      "DyadMut_04": 1,
+      "DyadMut_05": 1,
+      "DyadMut_06": 0
+    }
+  },
+  "critical_parameters_spec": {
+    "rescue_buffer_pH": {
+      "kind": "range",
+      "min": 9.5,
+      "max": 10.5
+    },
+    "wt_local_minimum_pH": {
+      "kind": "range",
+      "min": 7.6,
+      "max": 8.4
+    },
+    "acceptor_substrate": {
+      "kind": "enum",
+      "allowed": [
+        "phloretin"
+      ]
+    }
+  }
+}

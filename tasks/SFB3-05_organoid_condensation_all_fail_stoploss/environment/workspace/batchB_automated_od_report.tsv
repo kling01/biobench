@@ -1,0 +1,6 @@
+candidate_id	raw_tiff_path	apparent_well_od	intensity_span_95_5_16bit
+EdgeBatch_W01	raw_phenix_batchB/EdgeBatch_W01.tiff	0.897	7682.0
+EdgeBatch_W02	raw_phenix_batchB/EdgeBatch_W02.tiff	0.7429	3798.0
+EdgeBatch_W03	raw_phenix_batchB/EdgeBatch_W03.tiff	0.9021	7535.0
+EdgeBatch_W04	raw_phenix_batchB/EdgeBatch_W04.tiff	0.7585	3819.0
+EdgeBatch_W05	raw_phenix_batchB/EdgeBatch_W05.tiff	0.7411	3914.0

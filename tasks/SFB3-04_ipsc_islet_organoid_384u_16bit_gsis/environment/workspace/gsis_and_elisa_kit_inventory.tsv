@@ -1,0 +1,4 @@
+resource	quantity	assay_insert_detail
+Mercodia_Insulin_ELISA_Strips	6_strips_x_8_wells	Kit includes 6 non-zero insulin calibrator vials + 1 KRBH zero-media blank; all ELISA standards, blanks, and supernatant samples are run in technical duplicate
+Static_GSIS_Challenge_Steps	3_challenges	2.8 mM Low Glucose (1h) -> 16.7 mM High Glucose (1h) -> 30 mM KCl depolarization (1h)
+Culture_Vessel	Corning_3830_384U	1 differentiated Stage-7 islet organoid seeded per well at Day 14

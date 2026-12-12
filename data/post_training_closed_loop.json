@@ -1,0 +1,82 @@
+{
+  "headline_zh": "后训练闭环实证：Qwen2.5-7B 经难度筛题 + SFT + GRPO 后反超 2 倍参数 Qwen2.5-14B",
+  "headline_en": "Post-Training Closed-Loop Proof: Qwen2.5-7B Surpasses 2x Larger Qwen2.5-14B via Difficulty Filtering + SFT + GRPO",
+  "pipeline": {
+    "verified_trajectories": 2356,
+    "compute_savings_factor": "2.6x–3.1x",
+    "zero_gradient_filtered_pct": 45.4,
+    "medqa_holdout_base": 60.5,
+    "medqa_holdout_post": "61.5%–62.5% (零遗忘 / Zero forgetting)",
+    "thinking_tokens_before": 370,
+    "thinking_tokens_after": 316,
+    "truncation_rate_before_pct": 2.8,
+    "truncation_rate_after_pct": 1.0,
+    "counterfactual_judge_real_pct": 48.0,
+    "counterfactual_judge_placebo_pct": 47.0,
+    "expert_bottleneck_lift_from_pct": 11.0,
+    "expert_bottleneck_lift_to_pct": 24.0
+  },
+  "benchmarks": [
+    {
+      "key": "pqa",
+      "zh_name": "湿实验协议问答 PQA (350 题)",
+      "en_name": "Wet-Lab Protocol QA (PQA, n=350)",
+      "qwen_7b_base": 55.7,
+      "qwen_14b_base": 63.7,
+      "biobench_7b_post": 66.0,
+      "biobench_7b_range": "65.1%–66.0%",
+      "delta_vs_7b": "+9.4~10.3 pp (p = 0.00014)",
+      "delta_vs_14b": "+1.4~2.3 pp (反超 14B / Beats 14B)",
+      "delta_vs_14b_zh": "+1.4~2.3 pp (反超 14B)",
+      "delta_vs_14b_en": "+1.4~2.3 pp (Beats 14B)",
+      "delta_vs_7b_zh": "+9.4~10.3 pp (p = 0.00014)",
+      "delta_vs_7b_en": "+9.4~10.3 pp (p = 0.00014)"
+    },
+    {
+      "key": "ord",
+      "zh_name": "湿实验步骤排序 ORD (250 题)",
+      "en_name": "Protocol Step Ordering (ORD, n=250)",
+      "qwen_7b_base": 27.6,
+      "qwen_14b_base": 36.4,
+      "biobench_7b_post": 34.8,
+      "biobench_7b_range": "34.0%–34.8%",
+      "delta_vs_7b": "+6.4~7.2 pp",
+      "delta_vs_14b": "逼近 14B / Near 14B (-1.6 pp)",
+      "delta_vs_14b_zh": "逼近 14B (-1.6 pp)",
+      "delta_vs_14b_en": "Near 14B (-1.6 pp)",
+      "delta_vs_7b_zh": "+6.4~7.2 pp",
+      "delta_vs_7b_en": "+6.4~7.2 pp"
+    },
+    {
+      "key": "labbench_ood",
+      "zh_name": "外部零接触盲测 LAB-Bench (108 题)",
+      "en_name": "Zero-Contact OOD LAB-Bench (n=108)",
+      "qwen_7b_base": 11.1,
+      "qwen_7b_lenient": 31.5,
+      "qwen_14b_base": 42.6,
+      "biobench_7b_post": 39.8,
+      "biobench_7b_range": "38.0%–39.8%",
+      "delta_vs_7b": "严格分 +26.9~28.7 pp / 宽松分 +6.5~8.3 pp",
+      "delta_vs_14b": "零训练接触逼近 14B",
+      "delta_vs_14b_zh": "零接触逼近 14B",
+      "delta_vs_14b_en": "Zero-contact OOD",
+      "delta_vs_7b_zh": "严格分 +26.9~28.7 pp / 宽松分 +6.5~8.3 pp",
+      "delta_vs_7b_en": "+26.9~28.7 pp strict / +6.5~8.3 pp lenient"
+    },
+    {
+      "key": "biobench_52",
+      "zh_name": "BioBench 沙箱综合主榜 (52 题)",
+      "en_name": "BioBench Harbor Sandbox Suite (n=52)",
+      "qwen_7b_base": 11.4,
+      "qwen_14b_base": 15.3,
+      "biobench_7b_post": 30.2,
+      "biobench_7b_range": "30.2%",
+      "delta_vs_7b": "+18.8 pp",
+      "delta_vs_14b": "+14.9 pp (反超 14B)",
+      "delta_vs_14b_zh": "+14.9 pp (反超 14B)",
+      "delta_vs_14b_en": "+14.9 pp (Beats 14B)",
+      "delta_vs_7b_zh": "+18.8 pp",
+      "delta_vs_7b_en": "+18.8 pp"
+    }
+  ]
+}

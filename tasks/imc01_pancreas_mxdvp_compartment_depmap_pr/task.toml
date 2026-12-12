@@ -1,0 +1,25 @@
+schema_version = "1.1"
+
+[task]
+name = "biobench/imc01_pancreas_mxdvp_compartment_depmap_pr"
+version = "3.0.0"
+description = "Verified primary source-data benchmark task (spatial_proteomics)"
+
+[metadata]
+split = "bench_core"
+track = "spatial_proteomics"
+source_ref = "DOI:10.1038/s41467-026-77890-y (PMC13710848, CC-BY-4.0) + DepMap_24Q4 (CC-BY-4.0)"
+true_pr_action = "execute_wetlab_validation"
+
+[environment]
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "none"
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 120.0

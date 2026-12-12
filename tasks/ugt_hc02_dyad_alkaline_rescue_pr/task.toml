@@ -1,0 +1,26 @@
+schema_version = "1.1"
+
+[task]
+name = "biobench/ugt_hc02_dyad_alkaline_rescue_pr"
+version = "2.0.0"
+description = "Primary wet-lab raw data to next-round Wet-Lab Pull Request (heavy_cannon_3d)"
+keywords = ["enzyme-engineering", "chemical-rescue", "pH-profile", "electrostatics"]
+
+[metadata]
+split = "bench_core"
+track = "heavy_cannon_3d"
+source_ref = "PMC13788218"
+true_pr_action = "execute_wetlab_validation"
+
+[environment]
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "none"
+
+[agent]
+timeout_sec = 2700.0
+
+[verifier]
+timeout_sec = 300.0

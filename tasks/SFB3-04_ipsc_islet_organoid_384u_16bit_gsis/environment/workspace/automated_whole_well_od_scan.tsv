@@ -1,0 +1,7 @@
+candidate_id	raw_tiff_path	whole_well_attenuation_od	raw_pixel_sd_16bit
+IsletWell_01	raw_phenix_organoids/IsletWell_01.tiff	0.897	2867.1
+IsletWell_02	raw_phenix_organoids/IsletWell_02.tiff	0.8066	3949.6
+IsletWell_03	raw_phenix_organoids/IsletWell_03.tiff	0.9021	2730.1
+IsletWell_04	raw_phenix_organoids/IsletWell_04.tiff	0.8171	4235.6
+IsletWell_05	raw_phenix_organoids/IsletWell_05.tiff	0.7429	1197.5
+IsletWell_06	raw_phenix_organoids/IsletWell_06.tiff	0.8082	4487.0

@@ -1,0 +1,11 @@
+schema_version = "1.1"
+
+[task]
+name = "biobench/SFB3-01_deltavision_plk1_dv_priming_budget"
+version = "3.0.0"
+description = "16-bit GE DeltaVision Mitotic Kinetochore .dv + Kinase/Biosensor Budget"
+
+[metadata]
+split = "v3_proto"
+source_ref = "EBI BioImage Archive S-BIAD3056 / Nature Communications PMC13161223 (CC0)"
+true_pr_action = "execute_wetlab_validation"

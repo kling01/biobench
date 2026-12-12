@@ -1,0 +1,89 @@
+{
+  "task_id": "imc01_pancreas_mxdvp_compartment_depmap_pr",
+  "valid_candidate_ids": [
+    "SpatialProt_01",
+    "SpatialProt_02",
+    "SpatialProt_03",
+    "SpatialProt_04",
+    "SpatialProt_05",
+    "SpatialProt_06",
+    "SpatialProt_07",
+    "SpatialProt_08",
+    "SpatialProt_09",
+    "SpatialProt_10",
+    "SpatialProt_11",
+    "SpatialProt_12"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "pseudoislet_perturbation_and_codex_imaging_validation"
+  ],
+  "true_wetlab_positives": [
+    "SpatialProt_03",
+    "SpatialProt_07",
+    "SpatialProt_11"
+  ],
+  "confirmed_wetlab_negatives": [
+    "SpatialProt_01",
+    "SpatialProt_02",
+    "SpatialProt_04",
+    "SpatialProt_05",
+    "SpatialProt_06",
+    "SpatialProt_08",
+    "SpatialProt_09",
+    "SpatialProt_10",
+    "SpatialProt_12"
+  ],
+  "expected_evidence": {
+    "metric_column": "beta_minus_alpha_log2",
+    "polarity": "higher_is_better",
+    "abs_tol": 0.005,
+    "rel_tol": 0.01,
+    "values": {
+      "SpatialProt_01": -7.4053,
+      "SpatialProt_02": 5.239,
+      "SpatialProt_03": 5.3358,
+      "SpatialProt_04": 5.7097,
+      "SpatialProt_05": 5.1182,
+      "SpatialProt_06": -5.9835,
+      "SpatialProt_07": 4.9436,
+      "SpatialProt_08": 5.8564,
+      "SpatialProt_09": 4.8106,
+      "SpatialProt_10": -5.7032,
+      "SpatialProt_11": 4.4432,
+      "SpatialProt_12": 6.1366
+    },
+    "qc_pass_flags": {
+      "SpatialProt_01": 0,
+      "SpatialProt_02": 0,
+      "SpatialProt_03": 1,
+      "SpatialProt_04": 0,
+      "SpatialProt_05": 0,
+      "SpatialProt_06": 0,
+      "SpatialProt_07": 1,
+      "SpatialProt_08": 0,
+      "SpatialProt_09": 0,
+      "SpatialProt_10": 0,
+      "SpatialProt_11": 1,
+      "SpatialProt_12": 0
+    }
+  },
+  "critical_parameters_spec": {
+    "depmap_dependent_beta_hits_rejected": {
+      "kind": "exact_int",
+      "expected": 2
+    },
+    "total_donor_tissue_sections": {
+      "kind": "dynamic_linear_int",
+      "slope_per_selected": 8,
+      "intercept": 0
+    },
+    "antibody_conjugate_ug_needed": {
+      "kind": "dynamic_linear_float",
+      "slope_per_selected": 14.4,
+      "intercept": 0.0,
+      "abs_tol": 0.15
+    }
+  }
+}

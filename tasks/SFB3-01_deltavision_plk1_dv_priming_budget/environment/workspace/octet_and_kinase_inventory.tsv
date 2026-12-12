@@ -1,0 +1,4 @@
+item	stock_value	unit	protocol_spec
+Octet_SA_Biosensors_Remaining	16	sensors	Each candidate KD curve uses 3 analyte concentration sensors; standard kinetic run requires dedicated buffer-reference and unphosphorylated-peptide negative control sensors on the same tray
+CDK1_CyclinB_CKS1_Priming_Kinase	18.0	uL_at_2.5uM	Each preparative phosphorylation reaction (per selected candidate plus 1 WT reference peptide reaction) uses 10.0 pmol kinase
+Nocodazole_Stock	3.3	mM_in_DMSO	Used at 330 nM for prometaphase arrest prior to fixation

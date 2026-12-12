@@ -1,0 +1,11 @@
+schema_version = "1.1"
+
+[task]
+name = "biobench/SFB3-03_opera_phenix_klebsiella_16bit_mic_stock"
+version = "3.0.0"
+description = "2160x2160 16-bit Opera Phenix MDR K. pneumoniae + 48 nmol Stock / HepG2 DMSO Accounting"
+
+[metadata]
+split = "v3_proto"
+source_ref = "EBI BioImage Archive S-BIAD1851 / Nature Communications PMC13655182 (CC BY 4.0)"
+true_pr_action = "execute_wetlab_validation"

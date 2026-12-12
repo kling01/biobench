@@ -1,0 +1,72 @@
+{
+  "task_id": "drc01_vhh_neutralization_elisa_prozone_pr",
+  "valid_candidate_ids": [
+    "AssaySeries_01",
+    "AssaySeries_02",
+    "AssaySeries_03",
+    "AssaySeries_04",
+    "AssaySeries_05",
+    "AssaySeries_06",
+    "AssaySeries_07",
+    "AssaySeries_08"
+  ],
+  "max_wet_budget": 2,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "bivalent_fc_prnt_and_monotonic_elisa_confirmation"
+  ],
+  "true_wetlab_positives": [
+    "AssaySeries_03",
+    "AssaySeries_06"
+  ],
+  "confirmed_wetlab_negatives": [
+    "AssaySeries_01",
+    "AssaySeries_02",
+    "AssaySeries_04",
+    "AssaySeries_05",
+    "AssaySeries_07",
+    "AssaySeries_08"
+  ],
+  "expected_evidence": {
+    "metric_column": "ic50_ug_ml",
+    "polarity": "lower_is_better",
+    "abs_tol": 0.005,
+    "rel_tol": 0.02,
+    "values": {
+      "AssaySeries_01": 0.37219,
+      "AssaySeries_02": 2.91582,
+      "AssaySeries_03": 0.03252,
+      "AssaySeries_04": 6.3951,
+      "AssaySeries_05": 1.78278,
+      "AssaySeries_06": 0.01469,
+      "AssaySeries_07": 25.0,
+      "AssaySeries_08": 1.28851
+    },
+    "qc_pass_flags": {
+      "AssaySeries_01": 0,
+      "AssaySeries_02": 0,
+      "AssaySeries_03": 1,
+      "AssaySeries_04": 0,
+      "AssaySeries_05": 0,
+      "AssaySeries_06": 1,
+      "AssaySeries_07": 0,
+      "AssaySeries_08": 0
+    }
+  },
+  "critical_parameters_spec": {
+    "upper_calibrated_elisa_std_ng_ml": {
+      "kind": "range",
+      "min": 31.2,
+      "max": 31.3
+    },
+    "min_integer_esp_dilution_fold": {
+      "kind": "exact_int",
+      "expected": 4
+    },
+    "validation_96well_total_wells": {
+      "kind": "dynamic_linear_int",
+      "slope_per_selected": 24,
+      "intercept": 12
+    }
+  }
+}

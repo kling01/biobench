@@ -1,0 +1,11 @@
+schema_version = "1.1"
+
+[task]
+name = "biobench/SFB3-05_organoid_condensation_all_fail_stoploss"
+version = "3.0.0"
+description = "1080x1080 16-bit Opera Phenix #1400L19207 All-Failed Condensation/Lysis Stop-Loss"
+
+[metadata]
+split = "v3_proto"
+source_ref = "EBI BioImage Archive S-BIAD3908 (NIH / NYSCF 2026, CC BY 4.0)"
+true_pr_action = "abort_stop_loss"

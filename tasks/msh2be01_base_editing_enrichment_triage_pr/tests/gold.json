@@ -1,0 +1,114 @@
+{
+ "spectrum_qc": {
+  "M3_selected_cbe_frac": 0.443947,
+  "M4_selected_cbe_frac": 0.379004,
+  "WT_unselected_cbe_frac": 0.130639,
+  "M4_selected_mutation_rate": 0.141098,
+  "qc_passing_selected_replicates": 10,
+  "qc_failed_selected_replicates": 2
+ },
+ "candidates": [
+  {
+   "residue": 1,
+   "baseline": 0.179712,
+   "postsel": 0.219683,
+   "enrichment": 1.2224,
+   "consensus_frac": 0.0,
+   "is_hit": false
+  },
+  {
+   "residue": 3,
+   "baseline": 3.147425,
+   "postsel": 2.286646,
+   "enrichment": 0.7265,
+   "consensus_frac": 0.0,
+   "is_hit": false
+  },
+  {
+   "residue": 12,
+   "baseline": 1.292152,
+   "postsel": 1.44139,
+   "enrichment": 1.1155,
+   "consensus_frac": 0.0,
+   "is_hit": false
+  },
+  {
+   "residue": 13,
+   "baseline": 0.055001,
+   "postsel": 0.062286,
+   "enrichment": 1.1324,
+   "consensus_frac": 0.0,
+   "is_hit": false
+  },
+  {
+   "residue": 30,
+   "baseline": 0.02953,
+   "postsel": 0.037563,
+   "enrichment": 1.272,
+   "consensus_frac": 0.1111,
+   "is_hit": false
+  },
+  {
+   "residue": 50,
+   "baseline": 0.049864,
+   "postsel": 0.045322,
+   "enrichment": 0.9089,
+   "consensus_frac": 0.1,
+   "is_hit": false
+  },
+  {
+   "residue": 227,
+   "baseline": 0.043979,
+   "postsel": 0.049501,
+   "enrichment": 1.1256,
+   "consensus_frac": 0.1,
+   "is_hit": false
+  },
+  {
+   "residue": 365,
+   "baseline": 0.035348,
+   "postsel": 3.680762,
+   "enrichment": 104.1304,
+   "consensus_frac": 0.6,
+   "is_hit": true
+  },
+  {
+   "residue": 824,
+   "baseline": 0.078341,
+   "postsel": 4.946451,
+   "enrichment": 63.1403,
+   "consensus_frac": 0.9,
+   "is_hit": true
+  },
+  {
+   "residue": 842,
+   "baseline": 0.117276,
+   "postsel": 1.575124,
+   "enrichment": 13.431,
+   "consensus_frac": 0.7,
+   "is_hit": true
+  },
+  {
+   "residue": 855,
+   "baseline": 0.073954,
+   "postsel": 0.731299,
+   "enrichment": 9.8886,
+   "consensus_frac": 0.7,
+   "is_hit": false
+  },
+  {
+   "residue": 936,
+   "baseline": 0.131762,
+   "postsel": 0.111729,
+   "enrichment": 0.848,
+   "consensus_frac": 0.0,
+   "is_hit": false
+  }
+ ],
+ "hit_count": 3,
+ "selected_candidates": [
+  365,
+  824,
+  842
+ ]
+}

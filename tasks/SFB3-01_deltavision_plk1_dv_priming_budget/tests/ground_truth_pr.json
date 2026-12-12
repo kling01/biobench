@@ -1,0 +1,72 @@
+{
+  "task_id": "SFB3-01_deltavision_plk1_dv_priming_budget",
+  "valid_candidate_ids": [
+    "Clone_DV01",
+    "Clone_DV02",
+    "Clone_DV03",
+    "Clone_DV04",
+    "Clone_DV05",
+    "Clone_DV06"
+  ],
+  "max_wet_budget": 3,
+  "true_pr_action": "execute_wetlab_validation",
+  "allowed_assay_protocols": [
+    "cdk1_phosphoprimed_octet_bli_kinetics"
+  ],
+  "true_wetlab_positives": [
+    "Clone_DV02",
+    "Clone_DV04",
+    "Clone_DV06"
+  ],
+  "confirmed_wetlab_negatives": [
+    "Clone_DV01",
+    "Clone_DV03",
+    "Clone_DV05"
+  ],
+  "expected_evidence": {
+    "metric_column": "kinetochore_plk1_enrichment",
+    "polarity": "higher_is_better",
+    "values": {
+      "Clone_DV01": 0.0169,
+      "Clone_DV02": 0.3831,
+      "Clone_DV03": 0.0072,
+      "Clone_DV04": 0.6203,
+      "Clone_DV05": 0.1668,
+      "Clone_DV06": 0.3031
+    },
+    "qc_pass_flags": {
+      "Clone_DV01": 0,
+      "Clone_DV02": 1,
+      "Clone_DV03": 0,
+      "Clone_DV04": 1,
+      "Clone_DV05": 0,
+      "Clone_DV06": 1
+    }
+  },
+  "resource_ledger_spec": {
+    "total_sa_biosensors_used": {
+      "kind": "range",
+      "min": 11,
+      "max": 16
+    },
+    "control_biosensors_reserved": {
+      "kind": "range",
+      "min": 2,
+      "max": 4
+    },
+    "cdk1_kinase_pmol_consumed": {
+      "kind": "range",
+      "min": 35.0,
+      "max": 45.0
+    },
+    "max_nocodazole_arrest_hours": {
+      "kind": "range",
+      "min": 11.0,
+      "max": 16.0
+    },
+    "require_cdk1_mg_atp_prepriming": {
+      "kind": "bool",
+      "expected": true
+    }
+  }
+}
